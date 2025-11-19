@@ -1,0 +1,96 @@
+.notifications {
+  width: 436px;
+  background: var(--card-background);
+  border: 1px solid var(--text-caption);
+  border-radius: 12px;
+  padding: 37px 60px;
+  color: #333;
+}
+
+.notificationsSection {
+  margin-bottom: 7px;
+}
+
+.notificationItem {
+  margin-bottom: 13px;
+}
+
+.notificationsHeader {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-family: var(--font-jost);
+  font-size: 24px;
+  font-weight: var(--weight-medium);
+  letter-spacing: -0.01em;
+}
+
+.linkButton {
+  font-family: var(--font-roboto);
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+  background: none;
+  border: none;
+  color: var(--text-link);
+  cursor: pointer;
+  font-weight: var(--weight-medium);
+  transition: color 0.2s;
+  padding: 22px 0;
+}
+
+.linkButton:hover {
+  color: var(--button-hover);
+}
+
+.linkButton:active {
+  color: var(--button-pressed);
+}
+
+.notificationCard {
+  display: flex;
+  align-items: flex-start;
+  background-color: var(--card-background);
+  border-radius: 10px;
+  margin-bottom: 2px;
+}
+
+.notificationIcon {
+  margin: 14px 7px 0px 0;
+}
+
+.notificationContent {
+  margin: 13px 0;
+  flex-grow: 1;
+}
+
+.notificationText {
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+.notificationSubtext {
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.notificationDate {
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+  color: var(--text-caption);
+  margin: 14px 0 0 10px;
+}

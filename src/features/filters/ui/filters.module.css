@@ -1,0 +1,124 @@
+.container {
+    position: relative;
+    width: 284px;
+    height: fit-content;
+    border-radius: 20px;
+    padding: 20px;
+    font-family: var(--font-jost);
+    font-weight: 500;
+    background-color: var(--input-background);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block-end: 39px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 24px;
+}
+
+.filtersCounter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resetButton {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    padding: 4px 8px 0;
+    color: var(--text-link);
+    font-family: var(--font-roboto-regular);
+    font-size: 14px;
+    background-color: transparent;
+    transition: opacity 0.2s;
+    cursor: pointer;
+}
+
+.resetButton:hover {
+    opacity: 0.8;
+}
+
+.resetButton:focus {
+    outline: none;
+}
+
+.resetIcon {
+    width: 24px;
+    height: 24px;
+    fill: #d9d9d9;
+}
+
+.filterSection {
+    margin: 35px 0;
+}
+
+.filterTitle {
+    margin-block-end: 10px;
+    color: var(--text-primary);
+    font-family: var(--font-jost);
+    font-size: 20px;
+}
+
+.category {
+    margin-block-end: 1px;
+}
+
+.categoryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 0;
+    cursor: pointer;
+}
+
+.subcategoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-inline-start: 24px;
+    margin-block-start: 8px;
+}
+
+.toggleButton {
+    display: flex;
+    align-items: center;
+    border: none;
+    padding: 0;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.textToggle {
+    font-family: var(--font-roboto);
+    font-weight: var(--weight-regular);
+    margin-inline-end: 8px;
+    color: var(--text-link);
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.chevronIcon {
+    width: 24px;
+    height: 24px;
+    margin-top: 3px;
+    transition: transform 0.2s;
+}
+
+.locationList {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    margin-block-end: 12px;
+    margin-block-start: 18px;
+}

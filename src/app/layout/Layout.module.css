@@ -1,0 +1,12 @@
+.container {
+    width: 1368px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.layoutPage {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    margin-bottom: 232px;
+}

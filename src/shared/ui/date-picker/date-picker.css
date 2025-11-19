@@ -1,0 +1,137 @@
+.day-picker-wrapper {
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-roboto);
+}
+
+.day-picker-input {
+  inline-size: 208px;
+  block-size: 48px;
+  border: 1px solid var(--text-caption, #69735d);
+  border-radius: 12px;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 150%;
+  color: var(--text-primary, #253017);
+  cursor: pointer;
+}
+
+.day-picker-container svg {
+  position: absolute;
+  top: 50%;
+  right: 24px;
+  transform: translateY(-50%);
+  fill: var(--text-caption, #69735d);
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+}
+
+.day-picker-popup {
+  box-sizing: border-box;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  top: 50px;
+  z-index: 1000;
+  background-color: var(--card-background, #fff);
+  border: 1px solid var(--text-caption, #69735d);
+  inline-size: 280px;
+  block-size: 360px;
+  border-radius: 12px;
+  padding: 16px 32px;
+}
+
+.day-picker-footer {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+
+.rdp-month_caption {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  text-transform: capitalize;
+}
+
+.rdp-months_dropdown {
+  text-transform: capitalize;
+}
+
+.rdp-dropdowns {
+  gap: 24px;
+}
+
+.rdp-today:not(.rdp-outside) {
+  color: var(--text-primary, #253017);
+}
+
+.rdp-weekday {
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--text-link);
+}
+
+.rdp-caption_label {
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+  color: var(--text-primary, #253017);
+}
+
+.rdp-selected .rdp-day_button {
+  background-color: var(--accent, #abd27a);
+  border: none;
+  font-size: 12px;
+}
+
+.rdp-chevron {
+  fill: var(--text-primary, #253017);
+  width: 24px;
+  height: 24px;
+}
+
+.rdp-day_button {
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: var(--text-primary, #253017);
+}
+
+.rdp-day_button,
+.rdp-day_button:hover,
+.rdp-day_button:focus {
+  transition: none;
+  animation: none;
+  border: none;
+}
+
+.error {
+  border: 1px solid var(--error, #bf3920);
+}
+
+.helperText.errorText {
+  color: var(--error, #bf3920);
+  font-family: var(--font-roboto);
+  font-weight: var(--weight-regular);
+  font-size: 12px;
+  line-height: 16px;
+}

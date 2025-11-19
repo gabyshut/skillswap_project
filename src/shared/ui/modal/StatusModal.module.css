@@ -1,0 +1,63 @@
+/* StatusModal.module.css */
+.modalContent {
+    padding: 40px;
+    text-align: center;
+    max-width: 400px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+}
+
+.iconContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: #f0f7e6;
+    margin: 0 auto 16px;
+}
+
+.icon {
+    color: #253017;
+}
+
+.textContent {
+    text-align: center;
+}
+
+.title {
+    font-family: "Jost", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #253017;
+    margin: 0 0 12px 0;
+    line-height: 1.2;
+}
+
+.message {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #253017;
+    line-height: 1.5;
+    margin: 0;
+    opacity: 0.8;
+}
+
+.button {
+    width: 100%;
+    max-width: 200px;
+    padding: 12px 24px;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+}

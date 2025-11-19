@@ -1,0 +1,36 @@
+:root {
+    --font-jost:
+        'Jost', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial,
+        sans-serif;
+    --font-roboto:
+        'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica,
+        Arial, sans-serif;
+
+    --weight-regular: 400;
+    --weight-medium: 500;
+
+    --text-primary: #253017; /* Основной текст */
+    --text-caption: #69735d; /* Подписи */
+    --disabled-text: #9ca197; /* Неактивный текст*/
+    --text-link: #508826; /* Цвет текстовых ссылок */
+
+    --toggle: #b2b9a9; /* Переключатель */
+    --disabled: #e4e8df; /* Неактивный */
+    --accent: #abd27a; /* Акцентный цвет */
+    --button-hover: #deebc5; /* Ховер кнопки */
+    --button-pressed: #508826; /* Кнопка нажата*/
+
+    --tag-biznes-i-karera: #eee7f7; /* Бизнес и карьера */
+    --tag-tvorchestvo-i-iskusstvo: #f7e7f2; /* Творчество и искусство */
+    --tag-inostrannye-yazyki: #ebe5c5; /* Иностранные языки */
+    --tag-obrazovanie-i-razvitie: #e7f2f6; /* Образование и развитие */
+    --tag-dom-i-uyut: #f7ebe5; /* Дом и уют */
+    --tag-zdorove-i-layfstayl: #e9f7e7; /* Здоровье и lifestyle */
+    --tag-plus: #e8ecf7;
+
+    --background-main: #f9faf7; /* Основной фон */
+    --card-background: #fff; /* Фон карточек */
+    --input-background: #fff; /* Фон инпутов */
+    --alarm: #e0796e; /* Аларм для уведомления*/
+    --error: #bf3920; /* Ошибка */
+}

@@ -1,0 +1,72 @@
+.city {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.title {
+    font-family: 'Jost';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    color: #253017;
+    margin-bottom: 20px;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #253017;
+}
+
+.option [type="checkbox"] {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border: 1px solid #253017;
+  border-radius: 50%;
+  margin-right: 8px;
+  position: relative;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.option input[type="checkbox"]::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background: transparent;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: background-color 0.2s ease;
+}
+
+.option input[type="checkbox"]:checked {
+  border-color: #508826;
+}
+
+.option input[type="checkbox"]:checked::after {
+  background: #508826;
+}
+
+.toggle{
+  display: flex;
+  justify-content: start;
+  background-color: white;
+  border: none;
+  color: #508826;
+}

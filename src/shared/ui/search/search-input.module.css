@@ -1,0 +1,68 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    width: 515px;
+    height: 48px;
+    background: var(--input-background, red);
+    border-radius: 12px;
+}
+
+.inputWrapper {
+    width: 100%;
+    display: flex;
+    gap: 3px;
+}
+
+.icon {
+    color: var(--text-caption, #69735d);
+    padding: 0 8px 0;
+}
+
+.input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0.05em;
+    color: var(--text-primary, #253017);
+    caret-color: var(--text-link, #508826);
+    font-family: var(--font-roboto-regular, sans-serif);
+}
+
+.input::placeholder {
+    color: var(--text-caption, #69735d);
+    font-size: 16px;
+    line-height: 24px;
+    font-family: var(--font-roboto-regular, sans-serif);
+}
+
+.input:focus::placeholder {
+    color: transparent;
+}
+
+.button {
+    display: flex;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.inputError {
+  border-color: red
+}

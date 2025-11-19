@@ -1,0 +1,100 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.inputContainer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    max-width: 436px;
+}
+
+.label {
+    font-family: var(--font-roboto);
+    font-weight: var(--weight-regular);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.input {
+    position: relative;
+    display: flex;
+    border: 1px solid var(--text-caption);
+    border-radius: 12px;
+    padding: 12px 54px 12px 20px;
+    font-family: var(--font-roboto);
+    font-weight: var(--weight-regular);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.input::placeholder {
+    color: var(--text-caption);
+    font-family: var(--font-roboto);
+    font-weight: var(--weight-regular);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.input:focus::placeholder {
+    color: transparent;
+}
+
+.toggleIcon {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    border: none;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+}
+
+.toggleIcon:focus {
+    outline: none;
+}
+
+.icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+}
+
+.helperText {
+    color: var(--text-primary, #253017);
+    font-family: var(--font-roboto);
+    font-weight: var(--weight-regular);
+    font-size: 12px;
+    line-height: 16px;
+}
+
+
+
+.error {
+    border: 1px solid var(--error, #e40e0e);
+}
+
+.helperText.errorText {
+    color: #e40e0e;
+    font-family: var(--font-roboto);
+    font-weight: var(--weight-regular);
+    font-size: 12px;
+    line-height: 16px;
+    padding-top: 4px;
+}
+
+.textarea {
+    box-sizing: border-box;
+    border: 1px solid var(--text-caption);
+    border-radius: 12px;
+    padding: 12px 20px;
+    inline-size: 460px;
+    block-size: 120px;
+    resize: none;
+}

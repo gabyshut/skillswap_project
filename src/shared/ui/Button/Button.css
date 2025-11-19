@@ -1,0 +1,79 @@
+@import '../../lib/constants/variables.css';
+
+.button {
+    cursor: pointer;
+    color: var(--text-color);
+    background-color: #fff;
+    height: 48px;
+    font-family: var(--font-roboto), sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2%;
+    border-radius: 12px;
+    border: 1px solid var(--accent);
+    padding: 12px 22px;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.button--primary {
+    background-color: var(--accent);
+    border: none;
+}
+
+.button--primary:hover {
+    background: var(--button-hover);
+}
+
+.button--primary:disabled {
+    color: var(--text-caption);
+    background: var(--disabled);
+}
+
+.button--primary:active {
+    background: var(--text-link, --button-pressed);
+    color: var(--card-background, --input);
+}
+
+.button--secondary {
+    background: none;
+    border: 1px solid var(--accent);
+}
+
+.button--secondary:hover {
+    color: var(--text-caption);
+    border: 1px solid var(--button-hover);
+}
+
+.button--secondary:disabled {
+    background: var(--card-background, --input);
+    border: 1px solid var(--disabled);
+    color: var(--disabled-text);
+}
+
+.button--secondary:active {
+    border: 1px solid var(--text-link, --button-pressed);
+    color: var(--text-color);
+}
+
+.button--tertiary {
+    background: var(--card-background, --input);
+    border: 1px solid transparent;
+}
+
+.button--tertiary:hover {
+    color: var(--text-caption);
+    border: 1px solid var(--button-hover);
+}
+
+.button--tertiary:disabled {
+    background: var(--card-background, --input);
+    border: 1px solid var(--disabled);
+    color: var(--disabled-text);
+}
+
+.button--tertiary:active {
+    border: 1px solid var(--text-link, --button-pressed);
+    color: var(--text-color);
+}

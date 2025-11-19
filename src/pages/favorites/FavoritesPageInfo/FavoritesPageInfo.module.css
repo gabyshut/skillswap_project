@@ -1,0 +1,32 @@
+.container {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 46px;
+}
+
+.empty {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+}
+
+.emptyIcon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.emptyTitle {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.emptyText {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+}

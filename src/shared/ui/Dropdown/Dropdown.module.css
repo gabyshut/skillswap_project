@@ -1,0 +1,93 @@
+.dropdown {
+    position: relative;
+    width: 100%;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid var(--text-primary);
+    border-radius: 12px;
+    background-color: var(--input-background);
+}
+
+.placeholder {
+    font-weight: 400;
+    color: #69735D;
+}
+
+.selectedText {
+    font-weight: 500;
+    color: var(--text-primary);
+}
+
+.trigger {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: var(--input-background);
+    color: var(--text-primary);
+    border: 1px solid var(--disabled);
+    border-radius: 12px;
+    gap: 8px;
+}
+
+.trigger.open {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom: 1px solid var(--disabled);
+}
+
+.arrow,
+.closeIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrow.open {
+    transform: rotate(180deg);
+}
+
+.closeIcon.open  {
+    cursor: pointer;
+}
+
+.menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    max-height: 304px;
+    overflow-y: auto;
+    z-index: 1000;
+    background-color: #fff;
+    border: 1px solid var(--text-primary);
+    border-top: none;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    padding: 8px 0;
+}
+
+.menu::-webkit-scrollbar {
+    width: 4px;
+    background: transparent;
+}
+
+.menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.menu::-webkit-scrollbar-thumb {
+    background-color: var(--disabled);
+    border-radius: 8px;
+}
+
+.option {
+    padding: 4px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}

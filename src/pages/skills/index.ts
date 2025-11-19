@@ -1,0 +1,1 @@
+export { SkillsPage } from './SkillPage';

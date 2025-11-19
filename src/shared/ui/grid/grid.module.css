@@ -1,0 +1,5 @@
+.grid {
+    display: grid;
+    grid-template-columns: 324px 324px 324px;
+    gap: 24px;
+}

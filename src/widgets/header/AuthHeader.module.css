@@ -1,0 +1,94 @@
+.authHeader {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: flex-end;
+}
+
+.authHeaderButton {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background-color: transparent;
+}
+
+.authHeaderButton:hover {
+  border-color: transparent;
+}
+
+.authHeaderName {
+  color: var(--text-primary);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+}
+
+.authHeaderProfile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px;
+  margin-left: 4px;
+  cursor: pointer;
+  background-color: var(--background-main);
+}
+
+.authHeaderProfile:hover {
+  border-color: transparent;
+  color: var(--text-caption);
+}
+
+.authHeaderButtonNotifications {
+  background-image: url('../../public/assets/icons/notification.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.authHeaderButtonTheme {
+  background-image: url('../../public/assets/icons/switch-theme.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.authHeaderButtonLikes {
+  background-image: url('../../public/assets/like/like-inactive.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.authHeaderAvatar {
+  border-radius: 100%;
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0px;
+  top: 82px;
+  z-index: 1;
+  background: var(--card-background, --input);
+}
+
+.floating {
+  border: 1px solid var(--toggle);
+  border-radius: 12px;
+  padding: 40px;
+  background: var(--card-background, --input);
+}
+
+.propfilePopup {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profileLink {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 24px;
+  gap: 10px;
+}

@@ -1,0 +1,105 @@
+.header {
+    top: 0;
+    margin: 28px auto 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1368px;
+}
+
+.button {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    width: 308px;
+}
+
+.logo {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.logoIcon {
+    color: #abd27a;
+}
+
+.textLogo {
+    font-family: var(--font-jost);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 133%;
+    letter-spacing: -0.01em;
+}
+
+.menu {
+    font-family: var(--font-roboto);
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    height: 24px;
+    gap: 1.7rem;
+    vertical-align: baseline;
+    padding-left: 2px;
+}
+
+.chevronDown {
+    fill: var(--text-primary);
+    padding-left: 0.7rem;
+    padding-bottom: 0.08rem;
+    transition: transform 0.2s ease;
+}
+
+li,
+ol,
+ul {
+    list-style: none;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+    display: contents;
+}
+
+a:hover {
+    color: var(--text-link);
+    transition: color 0.15s ease-out;
+}
+
+/* Заглушка смены темы */
+.moon {
+    cursor: pointer;
+    border: none;
+    padding: 4px 0;
+    background-color: var(--background-main);
+}
+
+.moon:hover {
+    color: var(--text-link);
+    transition: color 0.2s ease-out;
+}
+
+.moon:focus,
+.moon:active {
+    outline: none;
+    box-shadow: none;
+}
+
+.dropdownWrapper {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    right: 233px;
+    top: 62px;
+    z-index: 1;
+    background: white;
+    min-width: 1136px;
+}
+
+.open {
+    transform: rotate(360deg);
+}
+

@@ -1,0 +1,11 @@
+.container {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 46px;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+}

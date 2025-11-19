@@ -1,0 +1,13 @@
+.button {
+    cursor: pointer;
+    color: var(--text-color);
+    background-color: #FFFFFF;
+    height: 48px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2%;
+    border-radius: 12px;
+    border: 1px solid #ABD27A;
+    padding: 12px 22px;
+}

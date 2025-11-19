@@ -1,0 +1,90 @@
+.profile_info {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: space-between;
+  box-sizing: border-box;
+  border-radius: 24px 24px 0 0;
+  padding: 60px;
+  background-color: var(--card-background, #fff);
+  inline-size: 1020px;
+  block-size: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-sizing: border-box;
+  inline-size: 100%;
+  max-inline-size: 460px;
+  max-width: 436px;
+  margin: 50px 60px;
+}
+
+.change_password {
+  color: var(--text-link, #508826FF);
+  font-family: var(--text-primary, sans-serif);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+}
+.birthday_gender_block {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  inline-size: 100%;
+}
+.birthday {
+  display: flex;
+  flex-direction: column;
+  inline-size: 218px;
+}
+.gender {
+  display: flex;
+  flex-direction: column;
+  inline-size: 218px;
+}
+.save_button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  inline-size: 100%;
+}
+
+.card {
+  position: relative;
+  block-size: fit-content;
+}
+
+.avatar {
+  border-radius: 50%;
+  inline-size: 244px;
+  aspect-ratio: 1/1;
+}
+
+.icon_edit_gallery {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: auto;
+  height: auto;
+  border-radius: 100px;
+  padding: 16px;
+  background-color: var(--button-hover,#DEEBC5FF);
+  cursor: pointer;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  flex-grow: 1;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.buttons > * {
+  flex: 1;
+  justify-content: center;
+}

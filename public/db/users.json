@@ -1,0 +1,500 @@
+{
+  "users": [
+    {
+      "email": "example@mail.com",
+      "id": 1,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/32.jpg",
+      "name": "Иван Петров",
+      "location": "Москва",
+      "age": "29 лет",
+      "gender": "Мужской",
+      "userInfo": "Иван — практик проектного управления с опытом ведения кросс-функциональных команд. Умеет раскладывать цели на спринты и выстраивать понятные процессы. Делится техниками тайм-менеджмента: приоритизация, буфер времени, ретроспектива дня. Ищет обмен по английскому и иллюстрации для расширения кругозора.",
+      "skillCanTeach": [
+        { "id": 7, "name": "Проектное управление", "description": "Навыки планирования, контроля и реализации проектов." },
+        { "id": 6, "name": "Тайм-менеджмент", "description": "Умение эффективно управлять своим временем и приоритетами." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?code", "https://source.unsplash.com/random/300x200?javascript"],
+      "subcategoriesWantToLearn": [{ "id": 9, "name": "Английский" }, { "id": 22, "name": "Рисование и иллюстрация" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 2,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/45.jpg",
+      "name": "Анна Смирнова",
+      "location": "Санкт-Петербург",
+      "age": "26 лет",
+      "gender": "Женский",
+      "userInfo": "Анна — иллюстратор, совмещающий академическую базу и digital-подходы. Помогает поставить руку, объясняет композицию и работу со светом. В креативном письме любит практику коротких форм и разбор сюжетов. Хочет прокачать тайм-менеджмент и ЗОЖ, чтобы поддерживать стабильный творческий ритм.",
+      "skillCanTeach": [
+        { "id": 22, "name": "Рисование и иллюстрация", "description": "Основы академического рисунка и цифровой иллюстрации." },
+        { "id": 27, "name": "Креативное письмо", "description": "Как развивать воображение и писать вдохновляющие тексты." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?art", "https://source.unsplash.com/random/300x200?illustration"],
+      "subcategoriesWantToLearn": [{ "id": 6, "name": "Тайм-менеджмент" }, { "id": 37, "name": "Питание и ЗОЖ" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 3,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/14.jpg",
+      "name": "Алексей Волков",
+      "location": "Новосибирск",
+      "age": "33 года",
+      "gender": "Мужской",
+      "userInfo": "Алексей выстраивает продажи и проектный контур вокруг них. Показывает, как превращать стратегию в KPI и прозрачные договорённости команды. В переговорах делает упор на интересы сторон и работу с возражениями. Для баланса развивает музыку и практики осознанности.",
+      "skillCanTeach": [
+        { "id": 7, "name": "Проектное управление", "description": "Как выстраивать работу команды и достигать целей." },
+        { "id": 3, "name": "Продажи и переговоры", "description": "Стратегии продаж и искусство убеждения." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?business", "https://source.unsplash.com/random/300x200?team"],
+      "subcategoriesWantToLearn": [{ "id": 25, "name": "Музыка и звук" }, { "id": 36, "name": "Йога и медитация" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 4,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/11.jpg",
+      "name": "Екатерина Орлова",
+      "location": "Казань",
+      "age": "31 год",
+      "gender": "Женский",
+      "userInfo": "Екатерина любит простую и полезную еду и объясняет кулинарию без перегруза. Помогает планировать меню и закупки под семейный бюджет. Делится лайфхаками по домашним финансам — от учёта расходов до финансовых целей. Интересуется японским и личностным ростом.",
+      "skillCanTeach": [
+        { "id": 18, "name": "Приготовление еды", "description": "Рецепты здорового питания и основы кулинарии." },
+        { "id": 17, "name": "Домашние финансы", "description": "Как планировать бюджет и экономить с умом." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?food", "https://source.unsplash.com/random/300x200?home"],
+      "subcategoriesWantToLearn": [{ "id": 14, "name": "Японский" }, { "id": 30, "name": "Личностное развитие" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 5,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/7.jpg",
+      "name": "Дмитрий Соколов",
+      "location": "Екатеринбург",
+      "age": "28 лет",
+      "gender": "Мужской",
+      "userInfo": "Дмитрий — фанат структурного подхода к обучению и языкам. Помогает ставить реалистичные цели по немецкому и поддерживать мотивацию. Делится техниками запоминания и чек-листами повторения. В быту интересуется ЗОЖ и простыми рецептами.",
+      "skillCanTeach": [
+        { "id": 12, "name": "Немецкий", "description": "Базовые и продвинутые навыки немецкого языка." },
+        { "id": 31, "name": "Навыки обучения", "description": "Эффективные методы изучения новых тем." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?study", "https://source.unsplash.com/random/300x200?germany"],
+      "subcategoriesWantToLearn": [{ "id": 18, "name": "Приготовление еды" }, { "id": 42, "name": "Баланс жизни и работы" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 6,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/64.jpg",
+      "name": "Мария Николаева",
+      "location": "Ростов-на-Дону",
+      "age": "35 лет",
+      "gender": "Женский",
+      "userInfo": "Мария — консультант по ЗОЖ с акцентом на устойчивые привычки. Сочетает работу с питанием и мягкие практики для психического благополучия. Учит собирать рацион без крайностей и снижать стресс дыхательными техниками. Осваивает музыку как способ релакса и творчества.",
+      "skillCanTeach": [
+        { "id": 37, "name": "Питание и ЗОЖ", "description": "Основы правильного питания и фитнеса." },
+        { "id": 38, "name": "Ментальное здоровье", "description": "Практики для снижения стресса и тревожности." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?health", "https://source.unsplash.com/random/300x200?yoga"],
+      "subcategoriesWantToLearn": [{ "id": 3, "name": "Продажи и переговоры" }, { "id": 25, "name": "Музыка и звук" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 7,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/52.jpg",
+      "name": "Илья Кузнецов",
+      "location": "Владивосток",
+      "age": "40 лет",
+      "gender": "Мужской",
+      "userInfo": "Илья — предприниматель с опытом запуска и масштабирования сервисов. Делится тем, как валидировать гипотезы, считать юнит-экономику и собирать команду. В управлении фокусируется на делегировании и системе 1:1. Интересуется японским и творческим письмом для кросс-культурной коммуникации.",
+      "skillCanTeach": [
+        { "id": 8, "name": "Предпринимательство", "description": "Как открыть и развивать собственный бизнес." },
+        { "id": 1, "name": "Управление командой", "description": "Эффективное руководство и делегирование задач." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?startup", "https://source.unsplash.com/random/300x200?office"],
+      "subcategoriesWantToLearn": [{ "id": 14, "name": "Японский" }, { "id": 27, "name": "Креативное письмо" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 8,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/22.jpg",
+      "name": "Ольга Морозова",
+      "location": "Пермь",
+      "age": "24 года",
+      "gender": "Женский",
+      "userInfo": "Ольга — начинающий фотограф, любящий живой свет и историю кадра. Помогает освоить базу: экспозиция, композиция, цвет. Даёт небольшие задания на насмотренность и разбор референсов. Хочет подтянуть английский и скорочтение для работы с источниками.",
+      "skillCanTeach": [
+        { "id": 23, "name": "Фотография", "description": "Композиция, свет и постобработка фотографий." },
+        { "id": 29, "name": "Декор и DIY", "description": "Создание уютных вещей своими руками." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?photography", "https://source.unsplash.com/random/300x200?handmade"],
+      "subcategoriesWantToLearn": [{ "id": 9, "name": "Английский" }, { "id": 33, "name": "Скорочтение" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 9,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/36.jpg",
+      "name": "Никита Иванов",
+      "location": "Москва",
+      "age": "27 лет",
+      "gender": "Мужской",
+      "userInfo": "Никита выстраивает тренировки под цель: сила, выносливость или тонус. Объясняет основы восстановления — сон, нагрузка, питание. Делится простыми трекерами прогресса и мотивации. Хочет подтянуть маркетинг личного бренда и прокачать фотографию для контента.",
+      "skillCanTeach": [
+        { "id": 40, "name": "Физические тренировки", "description": "Программы тренировок для силы и выносливости." },
+        { "id": 41, "name": "Сон и восстановление", "description": "Как улучшить качество сна и восстановление." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?fitness", "https://source.unsplash.com/random/300x200?sleep"],
+      "subcategoriesWantToLearn": [{ "id": 2, "name": "Маркетинг и реклама" }, { "id": 23, "name": "Фотография" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 10,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/29.jpg",
+      "name": "Татьяна Лебедева",
+      "location": "Самара",
+      "age": "32 года",
+      "gender": "Женский",
+      "userInfo": "Татьяна — коуч и фасилитатор личных изменений. Помогает сформулировать ценности, цели и дорожные карты развития. Использует вопросы, рефлексию и мягкие практики ответственности. Интересуется кулинарией и музыкой как способами заботы о себе.",
+      "skillCanTeach": [
+        { "id": 30, "name": "Личностное развитие", "description": "Методы самоанализа и постановки целей." },
+        { "id": 35, "name": "Коучинг", "description": "Как помогать другим достигать целей." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?coaching", "https://source.unsplash.com/random/300x200?growth"],
+      "subcategoriesWantToLearn": [{ "id": 18, "name": "Приготовление еды" }, { "id": 25, "name": "Музыка и звук" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 11,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/20.jpg",
+      "name": "Сергей Климов",
+      "location": "Томск",
+      "age": "41 год",
+      "gender": "Мужской",
+      "userInfo": "Сергей помогает выстраивать личный бренд и маркетинговую стратегию под цели специалиста или проекта. Разбирает позиционирование, tone of voice и простые воронки продвижения. Делится инструментами аналитики и контент-планами. Для баланса практикует йогу и изучает китайский.",
+      "skillCanTeach": [
+        { "id": 4, "name": "Личный бренд", "description": "Как выстраивать профессиональную репутацию онлайн." },
+        { "id": 2, "name": "Маркетинг и реклама", "description": "Создание и продвижение брендов." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?brand", "https://source.unsplash.com/random/300x200?marketing"],
+      "subcategoriesWantToLearn": [{ "id": 36, "name": "Йога и медитация" }, { "id": 13, "name": "Китайский" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 12,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/37.jpg",
+      "name": "Светлана Попова",
+      "location": "Краснодар",
+      "age": "29 лет",
+      "gender": "Женский",
+      "userInfo": "Светлана ведёт занятия по музыке и звуку с упором на практику. Объясняет запись и сведение доступным языком, показывает базовые приёмы обработки. Во фотографии — про свет, композицию и цветокоррекцию. Хочет подтянуть тайм-менеджмент и заботу о психическом здоровье.",
+      "skillCanTeach": [
+        { "id": 25, "name": "Музыка и звук", "description": "Основы записи и сведения музыки." },
+        { "id": 23, "name": "Фотография", "description": "Постановка света и цветокоррекция." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?music", "https://source.unsplash.com/random/300x200?sound"],
+      "subcategoriesWantToLearn": [{ "id": 6, "name": "Тайм-менеджмент" }, { "id": 38, "name": "Ментальное здоровье" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 13,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/59.jpg",
+      "name": "Владислав Чернов",
+      "location": "Омск",
+      "age": "30 лет",
+      "gender": "Мужской",
+      "userInfo": "Владислав ведёт практики осознанности и йоги без мистики — через дыхание, внимание к телу и короткие ритуалы. Помогает выстроить устойчивые привычки и снизить уровень стресса. Делится плейлистами упражнений на 10–15 минут. Изучает испанский и увлекается комнатными растениями.",
+      "skillCanTeach": [
+        { "id": 39, "name": "Осознанность", "description": "Как быть здесь и сейчас и жить осознанно." },
+        { "id": 36, "name": "Йога и медитация", "description": "Практики дыхания и расслабления." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?meditation", "https://source.unsplash.com/random/300x200?zen"],
+      "subcategoriesWantToLearn": [{ "id": 11, "name": "Испанский" }, { "id": 19, "name": "Домашние растения" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 14,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/10.jpg",
+      "name": "Елизавета Савина",
+      "location": "Москва",
+      "age": "25 лет",
+      "gender": "Женский",
+      "userInfo": "Елизавета сочетаает креативное письмо и иллюстрацию: помогает придумывать истории и визуально их раскрывать. Разбирает структуру текста, ритм и работу с образами. В рисунке — наброски, композиция, цвет. Хочет прокачать навыки обучения и поддерживать здоровые привычки.",
+      "skillCanTeach": [
+        { "id": 27, "name": "Креативное письмо", "description": "Как создавать интересные истории и сценарии." },
+        { "id": 22, "name": "Рисование и иллюстрация", "description": "Базовые техники и цифровой арт." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?writing", "https://source.unsplash.com/random/300x200?painting"],
+      "subcategoriesWantToLearn": [{ "id": 31, "name": "Навыки обучения" }, { "id": 37, "name": "Питание и ЗОЖ" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 15,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/46.jpg",
+      "name": "Павел Фёдоров",
+      "location": "Сочи",
+      "age": "34 года",
+      "gender": "Мужской",
+      "userInfo": "Павел составляет тренировочные планы под бытовой ритм и цели. Объясняет технику базовых упражнений и контроль нагрузки. Делится практиками баланса работы и отдыха: планирование, микро-перерывы, сон. Хочет развивать личный бренд и английский для международных проектов.",
+      "skillCanTeach": [
+        { "id": 40, "name": "Физические тренировки", "description": "Тренировки на выносливость и функциональность." },
+        { "id": 42, "name": "Баланс жизни и работы", "description": "Как сохранять гармонию между делами и отдыхом." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?training", "https://source.unsplash.com/random/300x200?balance"],
+      "subcategoriesWantToLearn": [{ "id": 4, "name": "Личный бренд" }, { "id": 9, "name": "Английский" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 16,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/52.jpg",
+      "name": "Вера Карпова",
+      "location": "Уфа",
+      "age": "38 лет",
+      "gender": "Женский",
+      "userInfo": "Вера помогает приручить домашние растения и создать уют через детали декора. Учит подбирать освещение, полив и грунт под конкретные виды, а также делать простые DIY-акценты. Делится списками ухода и сезонными напоминаниями. Интересуется французским и темами личностного роста.",
+      "skillCanTeach": [
+        { "id": 19, "name": "Домашние растения", "description": "Уход и разведение комнатных растений." },
+        { "id": 29, "name": "Декор и DIY", "description": "Украшение интерьера своими руками." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?plants", "https://source.unsplash.com/random/300x200?interior"],
+      "subcategoriesWantToLearn": [{ "id": 10, "name": "Французский" }, { "id": 30, "name": "Личностное развитие" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 17,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/18.jpg",
+      "name": "Константин Егоров",
+      "location": "Саратов",
+      "age": "29 лет",
+      "gender": "Мужской",
+      "userInfo": "Константин помогает подготовиться к собеседованию и отточить резюме под вакансию. В переговорах делает упор на интересы сторон и структуру аргументов. Делится шаблонами писем и чек-листами подготовки. Дополняет экспертизу темами ЗОЖ и арт-терапии для устойчивости.",
+      "skillCanTeach": [
+        { "id": 3, "name": "Продажи и переговоры", "description": "Как закрывать сделки и работать с возражениями." },
+        { "id": 5, "name": "Резюме и собеседование", "description": "Как успешно пройти интервью и получить оффер." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?sales", "https://source.unsplash.com/random/300x200?interview"],
+      "subcategoriesWantToLearn": [{ "id": 37, "name": "Питание и ЗОЖ" }, { "id": 28, "name": "Арт-терапия" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 18,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/30.jpg",
+      "name": "Юлия Захарова",
+      "location": "Москва",
+      "age": "27 лет",
+      "gender": "Женский",
+      "userInfo": "Юлия готовит к IELTS/TOEFL: структура экзамена, тайминг, разбор типовых ошибок. Даёт живую разговорную практику и стратегии чтения/аудирования. Подбирает материалы под цель и срок. Параллельно интересуется проектным управлением и физподготовкой.",
+      "skillCanTeach": [
+        { "id": 15, "name": "Подготовка к экзаменам (IELTS, TOEFL)", "description": "Разбор типовых заданий и стратегия сдачи." },
+        { "id": 9, "name": "Английский", "description": "Разговорная практика и грамматика." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?english", "https://source.unsplash.com/random/300x200?learning"],
+      "subcategoriesWantToLearn": [{ "id": 7, "name": "Проектное управление" }, { "id": 40, "name": "Физические тренировки" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 19,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/26.jpg",
+      "name": "Роман Денисов",
+      "location": "Калининград",
+      "age": "36 лет",
+      "gender": "Мужской",
+      "userInfo": "Роман — предприниматель, который прошёл путь от идеи до устойчивых процессов. Делится проверенными подходами к запуску и балансировке жизни и бизнеса. Помогает считать юнит-экономику и строить недельный ритм. Для хобби развивает фотографию и звук.",
+      "skillCanTeach": [
+        { "id": 8, "name": "Предпринимательство", "description": "Создание стартапа с нуля." },
+        { "id": 42, "name": "Баланс жизни и работы", "description": "Как совмещать бизнес и личную жизнь." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?entrepreneur", "https://source.unsplash.com/random/300x200?startup2"],
+      "subcategoriesWantToLearn": [{ "id": 23, "name": "Фотография" }, { "id": 25, "name": "Музыка и звук" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 20,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/55.jpg",
+      "name": "Надежда Павлова",
+      "location": "Нижний Новгород",
+      "age": "34 года",
+      "gender": "Женский",
+      "userInfo": "Надежда помогает собрать видеопроект от идеи до финального монтажа. Объясняет ритм нарратива, склейки, базовую цветокоррекцию и звук. Во фотографии — про портрет и пейзаж. Для личного развития изучает французский и когнитивные техники.",
+      "skillCanTeach": [
+        { "id": 24, "name": "Видеомонтаж", "description": "Работа с видеоконтентом и монтаж." },
+        { "id": 23, "name": "Фотография", "description": "Основы портретной и пейзажной фотографии." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?video", "https://source.unsplash.com/random/300x200?camera"],
+      "subcategoriesWantToLearn": [{ "id": 10, "name": "Французский" }, { "id": 32, "name": "Когнитивные техники" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 21,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/9.jpg",
+      "name": "Максим Гусев",
+      "location": "Москва",
+      "age": "28 лет",
+      "gender": "Мужской",
+      "userInfo": "Максим разбирается в перформанс-маркетинге и продвижении личного бренда. Помогает сформировать позиционирование и быстрые каналы трафика. Делится шаблонами контент-планов и базовой аналитикой. Из интересов — темы ментального здоровья и ЗОЖ.",
+      "skillCanTeach": [
+        { "id": 2, "name": "Маркетинг и реклама", "description": "Интернет-маркетинг и таргетинг." },
+        { "id": 4, "name": "Личный бренд", "description": "Как продвигать себя в соцсетях." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?ads", "https://source.unsplash.com/random/300x200?marketing2"],
+      "subcategoriesWantToLearn": [{ "id": 38, "name": "Ментальное здоровье" }, { "id": 37, "name": "Питание и ЗОЖ" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 22,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/43.jpg",
+      "name": "Полина Андреева",
+      "location": "Иркутск",
+      "age": "25 лет",
+      "gender": "Женский",
+      "userInfo": "Полина ведёт основы актёрского мастерства: внимание, пластика, голос. В арт-терапии помогает мягко работать с эмоциями через творчество и образы. Даёт упражнения для сцены и уверенности. Хочет подтянуть немецкий и тайм-менеджмент.",
+      "skillCanTeach": [
+        { "id": 26, "name": "Актёрское мастерство", "description": "Основы сценического движения и речи." },
+        { "id": 28, "name": "Арт-терапия", "description": "Методы творчества для самопознания." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?theatre", "https://source.unsplash.com/random/300x200?arttherapy"],
+      "subcategoriesWantToLearn": [{ "id": 12, "name": "Немецкий" }, { "id": 6, "name": "Тайм-менеджмент" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 23,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/41.jpg",
+      "name": "Андрей Мельников",
+      "location": "Тула",
+      "age": "37 лет",
+      "gender": "Мужской",
+      "userInfo": "Андрей помогает упаковать резюме и подготовиться к интервью на практических кейсах. Делится структурами STAR и чек-листами ответов. В тайм-менеджменте делает упор на план-факт и недельный обзор. Интересуется китайским и сценической речью.",
+      "skillCanTeach": [
+        { "id": 5, "name": "Резюме и собеседование", "description": "Помощь в подготовке к карьерным изменениям." },
+        { "id": 6, "name": "Тайм-менеджмент", "description": "Как структурировать день для максимальной эффективности." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?career", "https://source.unsplash.com/random/300x200?resume"],
+      "subcategoriesWantToLearn": [{ "id": 13, "name": "Китайский" }, { "id": 26, "name": "Актёрское мастерство" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 24,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/12.jpg",
+      "name": "Алина Фролова",
+      "location": "Кемерово",
+      "age": "33 года",
+      "gender": "Женский",
+      "userInfo": "Алина ведёт практики личностного развития: цели, ценности, системы привычек. В когнитивных техниках — про память, внимание и мышление. Делится рабочими упражнениями на рефлексию. Для творчества осваивает видеомонтаж и музыку.",
+      "skillCanTeach": [
+        { "id": 30, "name": "Личностное развитие", "description": "Психологические инструменты роста." },
+        { "id": 32, "name": "Когнитивные техники", "description": "Развитие памяти и мышления." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?psychology", "https://source.unsplash.com/random/300x200?mindset"],
+      "subcategoriesWantToLearn": [{ "id": 24, "name": "Видеомонтаж" }, { "id": 25, "name": "Музыка и звук" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 25,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/53.jpg",
+      "name": "Степан Логинов",
+      "location": "Барнаул",
+      "age": "39 лет",
+      "gender": "Мужской",
+      "userInfo": "Степан объясняет бытовой ремонт простым языком: от инструмента до безопасности. Помогает составить план работ и список материалов. Делится методами хранения вещей и организации пространства. Хочет подтянуть английский и навыки коучинга для работы с заказчиками.",
+      "skillCanTeach": [
+        { "id": 20, "name": "Ремонт", "description": "Базовые навыки ремонта дома." },
+        { "id": 21, "name": "Хранение вещей", "description": "Как рационально организовать пространство." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?repair", "https://source.unsplash.com/random/300x200?home2"],
+      "subcategoriesWantToLearn": [{ "id": 9, "name": "Английский" }, { "id": 35, "name": "Коучинг" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 26,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/27.jpg",
+      "name": "Дарья Белова",
+      "location": "Тверь",
+      "age": "28 лет",
+      "gender": "Женский",
+      "userInfo": "Дарья преподаёт японский и французский от нуля до разговорного уровня. Делает упор на живую речь и культуру, помогает выстроить регулярность. Делится компактными словариками и карточками. Параллельно прокачивает личностное развитие и ЗОЖ.",
+      "skillCanTeach": [
+        { "id": 14, "name": "Японский", "description": "Основы японской грамматики и разговорной речи." },
+        { "id": 10, "name": "Французский", "description": "Разговорные выражения и произношение." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?japan", "https://source.unsplash.com/random/300x200?france"],
+      "subcategoriesWantToLearn": [{ "id": 30, "name": "Личностное развитие" }, { "id": 37, "name": "Питание и ЗОЖ" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 27,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/8.jpg",
+      "name": "Олег Васильев",
+      "location": "Новгород",
+      "age": "45 лет",
+      "gender": "Мужской",
+      "userInfo": "Олег — руководитель проектов с сильной управленческой базой. Показывает, как выстраивать ответственность, планирование и обратную связь. В проектном управлении опирается на Agile и Scrum. Для баланса практикует йогу и развивает фотографию.",
+      "skillCanTeach": [
+        { "id": 1, "name": "Управление командой", "description": "Опыт руководства крупными проектами." },
+        { "id": 7, "name": "Проектное управление", "description": "Методологии Agile и Scrum." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?management", "https://source.unsplash.com/random/300x200?project"],
+      "subcategoriesWantToLearn": [{ "id": 36, "name": "Йога и медитация" }, { "id": 23, "name": "Фотография" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 28,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/41.jpg",
+      "name": "Алёна Ковальчук",
+      "location": "Челябинск",
+      "age": "30 лет",
+      "gender": "Женский",
+      "userInfo": "Алёна работает с темами ментального здоровья и осознанности. Даёт простые практики самоподдержки, дыхания и работы с вниманием. Помогает снизить тревожность и выстроить бережный режим. Интересуется карьерными инструментами и заботой о растениях.",
+      "skillCanTeach": [
+        { "id": 38, "name": "Ментальное здоровье", "description": "Работа с тревогой и самопринятием." },
+        { "id": 39, "name": "Осознанность", "description": "Практики внимания и фокусировки." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?calm", "https://source.unsplash.com/random/300x200?selfcare"],
+      "subcategoriesWantToLearn": [{ "id": 5, "name": "Резюме и собеседование" }, { "id": 19, "name": "Домашние растения" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 29,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/62.jpg",
+      "name": "Артур Зайцев",
+      "location": "Воронеж",
+      "age": "26 лет",
+      "gender": "Мужской",
+      "userInfo": "Артур учит базовому ремонту и простым кулинарным приёмам для повседневной жизни. Помогает не бояться инструмента и кухни, даёт пошаговые инструкции. Делится списками покупок и техниками безопасности. Интересуется иллюстрацией и коучинговыми подходами.",
+      "skillCanTeach": [
+        { "id": 20, "name": "Ремонт", "description": "Сантехника и электрика для дома." },
+        { "id": 18, "name": "Приготовление еды", "description": "Как готовить вкусно и просто." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?tools", "https://source.unsplash.com/random/300x200?meal"],
+      "subcategoriesWantToLearn": [{ "id": 22, "name": "Рисование и иллюстрация" }, { "id": 35, "name": "Коучинг" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 30,
+      "avatarUrl": "https://randomuser.me/api/portraits/women/50.jpg",
+      "name": "Ксения Романова",
+      "location": "Тюмень",
+      "age": "31 год",
+      "gender": "Женский",
+      "userInfo": "Ксения соединяет креативное письмо и арт-терапию: помогает раскрывать идеи текстом и визуалом. Даёт упражнения на сюжет, образ и эмоциональную выразительность. Поддерживает регулярность через маленькие задания. Параллельно изучает немецкий и поддерживает форму.",
+      "skillCanTeach": [
+        { "id": 27, "name": "Креативное письмо", "description": "Сторителлинг и сценарное мышление." },
+        { "id": 28, "name": "Арт-терапия", "description": "Как через творчество работать с эмоциями." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?story", "https://source.unsplash.com/random/300x200?therapy"],
+      "subcategoriesWantToLearn": [{ "id": 12, "name": "Немецкий" }, { "id": 40, "name": "Физические тренировки" }]
+    },
+    {
+      "email": "example@mail.com",
+      "id": 31,
+      "avatarUrl": "https://randomuser.me/api/portraits/men/31.jpg",
+      "name": "Григорий Левин",
+      "location": "Москва",
+      "age": "42 года",
+      "gender": "Мужской",
+      "userInfo": "Григорий — предприниматель и маркетолог, который помогает упаковать продукт и вывести его на рынок. Делится опытом гипотез, каналов продвижения и аналитики. Умеет объяснять сложное простым языком и давать рабочие чек-листы. Для баланса практикует йогу и увлекается музыкой.",
+      "skillCanTeach": [
+        { "id": 8, "name": "Предпринимательство", "description": "Создание и масштабирование компании." },
+        { "id": 2, "name": "Маркетинг и реклама", "description": "Продвижение бизнеса через digital." }
+      ],
+      "images": ["https://source.unsplash.com/random/300x200?businessman", "https://source.unsplash.com/random/300x200?startup3"],
+      "subcategoriesWantToLearn": [{ "id": 36, "name": "Йога и медитация" }, { "id": 25, "name": "Музыка и звук" }]
+    }
+  ]
+}

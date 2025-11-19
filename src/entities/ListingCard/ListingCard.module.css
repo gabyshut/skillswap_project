@@ -1,0 +1,90 @@
+.card {
+  border-radius: 12px;
+  padding: 20px;
+  color: var(--text-primary, #253017);
+  background-color: var(--card-background, #fff);
+  max-inline-size: 324px;
+  max-block-size: 368px;
+    position: relative;
+}
+
+.user {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content;
+}
+
+.userDescription h3 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: -0.01em;
+}
+
+.userDescription p {
+  margin: 0;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 133%;
+  letter-spacing: 0.02em;
+}
+
+.userDescription {
+  align-self: center;
+  margin-left: 12px;
+}
+
+.userImage {
+  border-radius: 100%;
+  object-fit: fill;
+  block-size: 100px;
+  inline-size: 100px;
+}
+
+.skillsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.skillsBlock h4 {
+  margin: 0 0 8px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+}
+
+.skillsList {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  padding: 12px 24px;
+  background: var(--accent, #abd27a);
+  inline-size: 100%;
+  block-size: 48px;
+}
+
+.likeButton {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.description {
+  margin: 20px 0 4px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+}

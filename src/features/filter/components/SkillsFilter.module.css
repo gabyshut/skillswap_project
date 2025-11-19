@@ -1,0 +1,101 @@
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #1a1a1a;
+  font-size: 16px;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.category {
+  display: flex;
+  flex-direction: column;
+}
+
+.categoryTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.hiddenCheckbox {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+
+.customCheckbox {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #253017;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  transition: all 0.2s ease;
+}
+
+/* === Главная категория === */
+.categoryTitle .hiddenCheckbox:checked + .customCheckbox {
+  background-color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+.categoryTitle .hiddenCheckbox:checked + .customCheckbox::after {
+  content: "–";
+  color: white;
+  font-size: 22px;
+  line-height: 1;
+  font-weight: 600;
+}
+
+.subcategories {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.subcategory {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.subcategory .customCheckbox {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  border: 2px solid #d0d0d0;
+  transition: all 0.2s;
+}
+
+.subcategory .hiddenCheckbox:checked + .customCheckbox {
+  background-color: #2ecc71;
+  border-color: #2ecc71;
+}
+
+.subcategory .hiddenCheckbox:checked + .customCheckbox::after {
+  content: "✔";
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}

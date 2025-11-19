@@ -1,0 +1,7 @@
+.container {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 60px;
+  inline-size: 1368px;
+  block-size: 752px;
+}
